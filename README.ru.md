@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/media/icon.png" alt="Значок AICleaner" width="128" height="128"></p>
+
 <p align="center"><img src="docs/media/clean-ru.png" alt="AICleaner: экран «Очистка» разбирает папку «Загрузки» на «В архив», «Посмотреть самому», «Оставить» и «Защищено»" width="100%"></p>
 
 # AICleaner
